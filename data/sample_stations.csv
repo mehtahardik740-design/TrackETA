@@ -1,0 +1,17 @@
+station_code,station_name,city,state,latitude,longitude,zone
+MMCT,Mumbai Central,Mumbai,Maharashtra,18.969,72.8194,WR
+BVI,Borivali,Mumbai,Maharashtra,19.2288,72.8567,WR
+VAPI,Vapi,Vapi,Gujarat,20.3735,72.9083,WR
+ST,Surat,Surat,Gujarat,21.2049,72.8408,WR
+BRC,Vadodara Junction,Vadodara,Gujarat,22.3106,73.1806,WR
+ADI,Ahmedabad Junction,Ahmedabad,Gujarat,23.0265,72.601,WR
+RTM,Ratlam Junction,Ratlam,Madhya Pradesh,23.3342,75.0419,WR
+NAD,Nagda Junction,Nagda,Madhya Pradesh,23.4573,75.419,WR
+KOTA,Kota Junction,Kota,Rajasthan,25.2233,75.88,WCR
+SWM,Sawai Madhopur,Sawai Madhopur,Rajasthan,26.0173,76.3578,WCR
+JP,Jaipur Junction,Jaipur,Rajasthan,26.9196,75.7878,NWR
+AWR,Alwar Junction,Alwar,Rajasthan,27.553,76.6346,NWR
+MTJ,Mathura Junction,Mathura,Uttar Pradesh,27.4924,77.6737,NCR
+GGN,Gurgaon,Gurugram,Haryana,28.49,77.011,NR
+NZM,Hazrat Nizamuddin,New Delhi,Delhi,28.5877,77.2506,NR
+NDLS,New Delhi,New Delhi,Delhi,28.6429,77.2191,NR
